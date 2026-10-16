@@ -82,6 +82,39 @@ void handleSetPlan() {
   sendOk();
 }
 
+void handleListSaved() {
+  JsonDocument d;
+  Storage::listSaved(d["plans"].to<JsonArray>());
+  d["max"] = MAX_SAVED_PLANS;
+  sendJson(d);
+}
+
+void handleGetSaved() {
+  JsonDocument d;
+  if (!server.hasArg("slot") || !Storage::loadSaved(server.arg("slot").toInt(), d))
+    return sendError("Programma non trovato");
+  sendJson(d);
+}
+
+void handleStoreSaved() {
+  JsonDocument d;
+  if (!readBody(d)) return sendError("JSON non valido");
+  static Plan p;
+  String err;
+  if (!Storage::planFromJson(d.as<JsonObjectConst>(), p, err)) return sendError(err);
+  if (Storage::storeSaved(p) < 0)
+    return sendError("Archivio pieno (" + String(MAX_SAVED_PLANS) + " programmi): eliminane uno");
+  Log::info("Programma \"%s\" salvato nell'archivio", p.name.c_str());
+  sendOk();
+}
+
+void handleDeleteSaved() {
+  JsonDocument d;
+  if (!readBody(d)) return sendError("JSON non valido");
+  if (!Storage::deleteSaved(d["slot"] | 255)) return sendError("Programma non trovato");
+  sendOk();
+}
+
 void handleGetCalib() {
   JsonDocument d;
   Storage::calibToJson(d.to<JsonObject>());
@@ -182,6 +215,10 @@ void Web::begin() {
   server.on("/api/status", HTTP_GET, handleStatus);
   server.on("/api/plan", HTTP_GET, handleGetPlan);
   server.on("/api/plan", HTTP_POST, handleSetPlan);
+  server.on("/api/plans", HTTP_GET, handleListSaved);
+  server.on("/api/plans/get", HTTP_GET, handleGetSaved);
+  server.on("/api/plans/save", HTTP_POST, handleStoreSaved);
+  server.on("/api/plans/delete", HTTP_POST, handleDeleteSaved);
   server.on("/api/calib", HTTP_GET, handleGetCalib);
   server.on("/api/calib", HTTP_POST, handleSetCalib);
   server.on("/api/time", HTTP_POST, handleTime);

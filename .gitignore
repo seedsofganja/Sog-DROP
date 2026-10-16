@@ -6,3 +6,6 @@
 
 # Credenziali locali (vedi include/secrets.example.h)
 include/secrets.h
+
+# Anteprima generata da tools/preview.js
+tools/anteprima.html

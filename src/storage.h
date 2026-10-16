@@ -66,7 +66,14 @@ bool savePlan();
 bool saveCalib();
 bool saveState();
 void planToJson(JsonObject o);
+void planToJson(const Plan &p, JsonObject o);
 bool planFromJson(JsonObjectConst o, Plan &out, String &err);
 void calibToJson(JsonObject o);
 void calibFromJson(JsonObjectConst o);
+
+// Archivio dei programmi: copie salvate, separate dal piano attivo
+void listSaved(JsonArray a);
+bool loadSaved(uint8_t slot, JsonDocument &doc);
+int storeSaved(const Plan &p);  // stesso nome = sovrascrive; -1 se l'archivio è pieno
+bool deleteSaved(uint8_t slot);
 }

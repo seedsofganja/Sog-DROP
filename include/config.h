@@ -24,6 +24,7 @@ constexpr bool    USE_EU_DST    = true;
 constexpr uint8_t NUM_PLANTS = 3;
 constexpr uint8_t MAX_FERT   = 5;
 constexpr uint8_t MAX_WEEKS  = 30;
+constexpr uint8_t MAX_SAVED_PLANS = 10;  // programmi nell'archivio, oltre al piano attivo
 
 // ---------------- Pin (ESP32 DevKit V1) ----------------
 constexpr uint8_t PIN_VALVE = 23;                        // elettrovalvola rubinetto

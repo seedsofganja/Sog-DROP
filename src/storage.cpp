@@ -10,6 +10,8 @@ const char *PLAN_PATH = "/plan.json";
 const char *CALIB_PATH = "/calib.json";
 const char *STATE_PATH = "/state.json";
 
+String savedPath(uint8_t slot) { return "/lib" + String(slot) + ".json"; }
+
 bool readJson(const char *path, JsonDocument &doc) {
   File f = LittleFS.open(path, "r");
   if (!f) return false;
@@ -144,7 +146,9 @@ bool Storage::saveState() {
   return writeJson(STATE_PATH, doc);
 }
 
-void Storage::planToJson(JsonObject o) {
+void Storage::planToJson(JsonObject o) { planToJson(plan, o); }
+
+void Storage::planToJson(const Plan &plan, JsonObject o) {
   char buf[12];
   o["active"] = plan.active;
   o["name"] = plan.name;
@@ -239,4 +243,40 @@ void Storage::calibFromJson(JsonObjectConst o) {
   }
   uint16_t mix = o["mixSeconds"] | calib.mixSeconds;
   calib.mixSeconds = min<uint16_t>(mix, 120);
+}
+
+void Storage::listSaved(JsonArray a) {
+  for (uint8_t s = 0; s < MAX_SAVED_PLANS; s++) {
+    JsonDocument doc;
+    if (!readJson(savedPath(s).c_str(), doc)) continue;
+    JsonObject o = a.add<JsonObject>();
+    o["slot"] = s;
+    o["name"] = doc["name"].as<String>();
+    o["weeks"] = doc["weeks"].size();
+  }
+}
+
+bool Storage::loadSaved(uint8_t slot, JsonDocument &doc) {
+  return slot < MAX_SAVED_PLANS && readJson(savedPath(slot).c_str(), doc);
+}
+
+int Storage::storeSaved(const Plan &p) {
+  int slot = -1, free = -1;
+  for (uint8_t s = 0; s < MAX_SAVED_PLANS && slot < 0; s++) {
+    JsonDocument doc;
+    if (!readJson(savedPath(s).c_str(), doc)) {
+      if (free < 0) free = s;
+    } else if (doc["name"].as<String>() == p.name) {
+      slot = s;
+    }
+  }
+  if (slot < 0) slot = free;
+  if (slot < 0) return -1;
+  JsonDocument doc;
+  planToJson(p, doc.to<JsonObject>());
+  return writeJson(savedPath(slot).c_str(), doc) ? slot : -1;
+}
+
+bool Storage::deleteSaved(uint8_t slot) {
+  return slot < MAX_SAVED_PLANS && LittleFS.remove(savedPath(slot));
 }
