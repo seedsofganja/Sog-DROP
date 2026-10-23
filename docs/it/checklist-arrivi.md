@@ -49,8 +49,8 @@ Ordine fatto il 3 ottobre 2026, consegna prevista tra il 15 e il 23 ottobre. I v
 - [x] **#12 (×4 pacchetti) · Pompe 385 ×4**: provarle per pochi secondi a 12V, possibilmente con acqua, perché a secco si rovinano. Il tubo da 8×12 deve entrare bene sui loro raccordi. — ✅ arrivato 16/10
 - [x] **#18 · Elettrovalvola**: deve riportare 12V DC, ½" e **NC**. Dando i 12V deve fare *clic*. Controllare la freccia della direzione del flusso. — ✅ arrivato 16/10
 - [x] **#1 · Filtro a Y** in ottone, ½" femmina — ✅ arrivato 16/10
-- [ ] Tubo in silicone per le peristaltiche (2×4 o 3×5, secondo il loro raccordo), 10 m
-- [ ] Tubo in silicone 8×12, 10 m
+- [ ] Tubo in silicone 3×5 per le peristaltiche, 5 m
+- [ ] Tubo in silicone 8×12, 5 m
 - [ ] **Riduzioni 8 → 4 mm ×3**: provarle sia sul tubo 8×12 sia sul tubo 4/7.
 - [x] **#2 · Tubo da microirrigazione 4/7** — ✅ arrivato 16/10
 - [x] **#17 · Gocciolatori regolabili** — ✅ arrivato 16/10
@@ -71,23 +71,23 @@ Sostituiscono i pezzi del pacco combinato perso. Le ricerche vanno bene su AliEx
 
 | Pezzo | Qtà | Variante | Ricerca |
 |---|---|---|---|
-| Pompa peristaltica | 3 | **12V DC** vera, con la misura del tubo indicata nell'annuncio | `12V peristaltic dosing pump` |
+| Pompa peristaltica | 3 | **12V DC** vera, testa **3×5** (tutte e 3 uguali) | `12V peristaltic dosing pump` |
 | Galleggiante a contatto | 2 | montaggio laterale | `float switch side mount` |
 | Riduzione portagomma in ottone | 3 | 8 → 4 mm | `brass barb reducer 8mm to 4mm` |
 | Diodi 1N4007 | almeno 10 | si trovano anche nei negozi di elettronica | `1N4007 diode` |
 | Cavo schermato 4 poli | 2 m | 24 AWG | `4 core shielded cable 24AWG` |
-| Tubo in silicone alimentare | 10 m | 8×12, per le pompe 385 | `food grade silicone tube 8x12` |
-| Tubo in silicone alimentare | 10 m | stessa misura del raccordo delle peristaltiche (2×4 o 3×5): **comprarlo dopo aver scelto le pompe** | `food grade silicone tube 2x4` |
+| Tubo in silicone alimentare | 5 m | 8×12, per le pompe 385 | `food grade silicone tube 8x12` |
+| Tubo in silicone alimentare | 5 m | 3×5, come la testa delle peristaltiche scelte | `food grade silicone tube 3x5` |
 
-Ordinati:
+Ordinati il 23/10/2026 su AliExpress (totale circa 65 € con le spedizioni):
 
-- [ ] Peristaltiche 12V ×3
-- [ ] Galleggianti ×2
-- [ ] Riduzioni 8 → 4 mm ×3
-- [ ] Diodi 1N4007
-- [ ] Cavo schermato 4 poli
-- [ ] Tubo in silicone 8×12
-- [ ] Tubo in silicone per le peristaltiche
+- [x] Peristaltiche 12V ×3, testa 3×5 (Tomorrow High Tech Store)
+- [x] Galleggianti ×2, laterali a becco d'anatra in PP (Shop1105843015 Store)
+- [x] Riduzioni 8 → 4 mm ×3 (SSJ5 Practical Home Hardware Store)
+- [x] Diodi 1N4007 ×10 (Shop1105249858 Store)
+- [x] Cavo schermato 4 poli 24 AWG, 2 m (Luobaide Store)
+- [x] Tubo in silicone 8×12, 5 m (YMAX First Met Store)
+- [x] Tubo in silicone 3×5, 5 m (Ammax Official Store)
 
 ## Da comprare in Italia
 
