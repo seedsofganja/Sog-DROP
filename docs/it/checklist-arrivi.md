@@ -67,7 +67,7 @@ Ordine fatto il 3 ottobre 2026, consegna prevista tra il 15 e il 23 ottobre. I v
 
 ## Da riordinare
 
-Sostituiscono i pezzi del pacco combinato perso, più i morsetti a leva. Le ricerche vanno bene su AliExpress, eBay e Amazon. **Fare ordini singoli**, senza la spedizione combinata.
+Sostituiscono i pezzi del pacco combinato perso. Le ricerche vanno bene su AliExpress, eBay e Amazon. **Fare ordini singoli**, senza la spedizione combinata.
 
 | Pezzo | Qtà | Variante | Ricerca |
 |---|---|---|---|
@@ -78,7 +78,6 @@ Sostituiscono i pezzi del pacco combinato perso, più i morsetti a leva. Le rice
 | Cavo schermato 4 poli | 2 m | 24 AWG | `4 core shielded cable 24AWG` |
 | Tubo in silicone alimentare | 10 m | 8×12, per le pompe 385 | `food grade silicone tube 8x12` |
 | Tubo in silicone alimentare | 10 m | stessa misura del raccordo delle peristaltiche (2×4 o 3×5): **comprarlo dopo aver scelto le pompe** | `food grade silicone tube 2x4` |
-| Morsetti a leva | 3 confezioni da 2 | **a 5 posti**, 0,08–2,5 (4) mm²: ne servono 5, uno resta di scorta. All'arrivo controllare che la leva scatti e che il filo, tirato, non si sfili | `lever wire connector 5 pin` |
 
 Ordinati:
 
@@ -89,11 +88,11 @@ Ordinati:
 - [ ] Cavo schermato 4 poli
 - [ ] Tubo in silicone 8×12
 - [ ] Tubo in silicone per le peristaltiche
-- [ ] Morsetti a leva a 5 posti
 
 ## Da comprare in Italia
 
 - [ ] Batteria CR2032
+- [ ] Morsetti a leva **a 5 posti** (negozio cinese, 0,08–2,5 (4) mm², confezioni da 2): 3 confezioni, cioè 5 morsetti più 1 di scorta. In negozio controllare che la leva scatti e che il filo, tirato, non si sfili
 - [ ] Raccordo dal rubinetto al filtro e nastro di teflon (portare una foto del rubinetto)
 - [ ] Saldatore e stagno, se mancano
 - [ ] Guaina termorestringente, distanziali M3 e fascette
