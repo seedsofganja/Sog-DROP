@@ -31,7 +31,7 @@ Le ricerche sono in inglese perché su AliExpress danno risultati migliori.
 | Alimentatore 12V 5A | 1 | 12V 5A, spina EU | `12V 5A power adapter` |
 | Step-down LM2596 (12V → 5V) | 1 | regolabile, va bene anche la confezione da 5 | `LM2596 DC-DC step down module` |
 | Portafusibile in linea con fusibile | 1 | 5A | `inline blade fuse holder ATC` |
-| Jack DC femmina 5,5×2,1 | 1 | facoltativo: in alternativa si taglia la spina dell'alimentatore | `DC power jack female 5.5x2.1` |
+| Jack DC femmina 5,5×2,1 | 1 | facoltativo: in alternativa si taglia la spina dell'alimentatore (scelta usata in questo montaggio) | `DC power jack female 5.5x2.1` |
 | Galleggiante a contatto | **2** | | `float switch side mount` |
 | Cavo USB dati | 1 | adatto alle prese del PC | `USB C data cable` |
 
@@ -73,7 +73,7 @@ Le ricerche sono in inglese perché su AliExpress danno risultati migliori.
 | Supermercato | Batteria CR2032 per l'RTC |
 | Materiale elettrico o ferramenta | 5 morsetti a leva Wago 221 a 5 posti |
 | Ferramenta o negozio di irrigazione | Raccordo dal rubinetto al filtro da ½" (portare una foto del rubinetto), nastro in teflon |
-| Casalinghi | Vasca da 5 L **opaca** per alimenti, 3-5 taniche o bottiglie opache con tappo |
+| Casalinghi | Vasca da circa 5 L **opaca** per alimenti (va bene anche un'altra misura, purché vasca più acqua restino sotto i 10 kg della cella), 3-5 taniche o bottiglie opache con tappo |
 | Facoltativo | Diodi 1N4007, uno per ogni pompa e per la valvola (vedi [Sicurezze](#sicurezze-da-rispettare-nel-cablaggio)) |
 
 Serve anche un **multimetro**, per regolare lo step-down e controllare i collegamenti.
