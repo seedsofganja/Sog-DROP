@@ -32,7 +32,7 @@ Ordine fatto il 3 ottobre 2026, consegna prevista tra il 15 e il 23 ottobre. I v
 - ~~**Jack DC 5,5×2,5**~~: non serve. Si taglia la spina dell'alimentatore e i due fili vanno al portafusibile e ai morsetti. Prima di tagliare, controllare con il multimetro qual è il + (di solito il filo con la scritta o la riga bianca).
 - [x] **#5 · LM2596**: è la prima prova da fare, appena arrivano lui e l'alimentatore. Alimentarlo a 12V e girare il trimmer finché in uscita si leggono **5,0V**. Non collegare niente all'ESP32 prima di questo passaggio. — ✅ arrivato 16/10
 - [x] **#9 · Portafusibile e fusibile da 5A**: controllare che il fusibile sia incluso e che sia da 5A. — ✅ arrivato 16/10
-- [ ] **Galleggianti ×2**: con il multimetro in continuità, portare il galleggiante su e giù, poi girarlo e ripetere. Annotare la posizione in cui il contatto è **chiuso a vasca non piena**.
+- [x] **#20 · Galleggianti ×2**: con il multimetro in continuità, portare il galleggiante su e giù, poi girarlo e ripetere. Annotare la posizione in cui il contatto è **chiuso a vasca non piena**. — ✅ arrivati 03/11
 - [ ] **Diodi 1N4007**: ne servono almeno **8** (4 pompe 385, la valvola e 3 peristaltiche).
 
 ## Cavi
