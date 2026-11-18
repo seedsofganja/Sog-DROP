@@ -90,7 +90,7 @@ Ordinati il 23/10/2026 su AliExpress (totale circa 65 € con le spedizioni):
 - [x] Tubo in silicone 3×5, 5 m (Ammax Official Store) — ✅ #22, 18/11
 
 > [!WARNING]
-> **18/11/2026: smarriti di nuovo** peristaltiche, riduzioni, diodi e tubo 8×12. Aprire le contestazioni ("Missing items", solo rimborso) prima che scada la protezione acquirente, con screenshot del tracking. Poi ricomprarli, possibilmente da un magazzino in Europa o in Italia.
+> **18/11/2026: smarriti di nuovo** peristaltiche, riduzioni, diodi e tubo 8×12. Già rimborsati. Da ricomprare, possibilmente da un magazzino in Europa o in Italia; diodi e riduzioni meglio in negozio.
 
 ## Da comprare in Italia
 
