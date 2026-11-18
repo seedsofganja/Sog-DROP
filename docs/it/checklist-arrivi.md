@@ -33,25 +33,25 @@ Ordine fatto il 3 ottobre 2026, consegna prevista tra il 15 e il 23 ottobre. I v
 - [x] **#5 · LM2596**: è la prima prova da fare, appena arrivano lui e l'alimentatore. Alimentarlo a 12V e girare il trimmer finché in uscita si leggono **5,0V**. Non collegare niente all'ESP32 prima di questo passaggio. — ✅ arrivato 16/10
 - [x] **#9 · Portafusibile e fusibile da 5A**: controllare che il fusibile sia incluso e che sia da 5A. — ✅ arrivato 16/10
 - [x] **#20 · Galleggianti ×2**: con il multimetro in continuità, portare il galleggiante su e giù, poi girarlo e ripetere. Annotare la posizione in cui il contatto è **chiuso a vasca non piena**. — ✅ arrivati 03/11
-- [ ] **Diodi 1N4007**: ne servono almeno **8** (4 pompe 385, la valvola e 3 peristaltiche).
+- [ ] **Diodi 1N4007**: ne servono almeno **8** (4 pompe 385, la valvola e 3 peristaltiche). — ❌ riordino smarrito (18/11)
 
 ## Cavi
 
 - [x] **#11 · Piattina 22 AWG**, circa 5 m — ✅ arrivato 16/10
 - [x] **#11 · Piattina 18 AWG**, circa 2 m — ✅ arrivato 16/10
 - [x] **#8 · Cavo 2 poli 20 AWG in PVC**, circa 20 m — ✅ arrivato 16/10
-- [ ] Cavo schermato a 4 poli, 1-2 m: controllare che ci sia davvero la calza o il foglio di alluminio
+- [x] **#21 · Cavo schermato a 4 poli**, 2 m: controllare che ci sia davvero la calza o il foglio di alluminio — ✅ arrivato 18/11
 - [x] **#10 · Dupont femmina-femmina** (kit MM+FF+MF) — ✅ arrivato 16/10
 
 ## Pompe e idraulica
 
-- [ ] **Peristaltiche 12V ×3**: provarle per qualche secondo a 12V. Controllare che il tubo in silicone entri sui loro raccordi.
+- [ ] **Peristaltiche 12V ×3**: provarle per qualche secondo a 12V. Controllare che il tubo in silicone entri sui loro raccordi. — ❌ riordino smarrito (18/11)
 - [x] **#12 (×4 pacchetti) · Pompe 385 ×4**: provarle per pochi secondi a 12V, possibilmente con acqua, perché a secco si rovinano. Il tubo da 8×12 deve entrare bene sui loro raccordi. — ✅ arrivato 16/10
 - [x] **#18 · Elettrovalvola**: deve riportare 12V DC, ½" e **NC**. Dando i 12V deve fare *clic*. Controllare la freccia della direzione del flusso. — ✅ arrivato 16/10
 - [x] **#1 · Filtro a Y** in ottone, ½" femmina — ✅ arrivato 16/10
-- [ ] Tubo in silicone 3×5 per le peristaltiche, 5 m
-- [ ] Tubo in silicone 8×12, 5 m
-- [ ] **Riduzioni 8 → 4 mm ×3**: provarle sia sul tubo 8×12 sia sul tubo 4/7.
+- [x] **#22 · Tubo in silicone 3×5** per le peristaltiche, 5 m — ✅ arrivato 18/11
+- [ ] Tubo in silicone 8×12, 5 m — ❌ riordino smarrito (18/11)
+- [ ] **Riduzioni 8 → 4 mm ×3**: provarle sia sul tubo 8×12 sia sul tubo 4/7. — ❌ riordino smarrito (18/11)
 - [x] **#2 · Tubo da microirrigazione 4/7** — ✅ arrivato 16/10
 - [x] **#17 · Gocciolatori regolabili** — ✅ arrivato 16/10
 
@@ -81,13 +81,16 @@ Sostituiscono i pezzi del pacco combinato perso. Le ricerche vanno bene su AliEx
 
 Ordinati il 23/10/2026 su AliExpress (totale circa 65 € con le spedizioni):
 
-- [x] Peristaltiche 12V ×3, testa 3×5 (Tomorrow High Tech Store)
-- [x] Galleggianti ×2, laterali a becco d'anatra in PP (Shop1105843015 Store)
-- [x] Riduzioni 8 → 4 mm ×3 (SSJ5 Practical Home Hardware Store)
-- [x] Diodi 1N4007 ×10 (Shop1105249858 Store)
-- [x] Cavo schermato 4 poli 24 AWG, 2 m (Luobaide Store)
-- [x] Tubo in silicone 8×12, 5 m (YMAX First Met Store)
-- [x] Tubo in silicone 3×5, 5 m (Ammax Official Store)
+- [x] Peristaltiche 12V ×3, testa 3×5 (Tomorrow High Tech Store) — ❌ smarrito
+- [x] Galleggianti ×2, laterali a becco d'anatra in PP (Shop1105843015 Store) — ✅ #20, 03/11
+- [x] Riduzioni 8 → 4 mm ×3 (SSJ5 Practical Home Hardware Store) — ❌ smarrito
+- [x] Diodi 1N4007 ×10 (Shop1105249858 Store) — ❌ smarrito
+- [x] Cavo schermato 4 poli 24 AWG, 2 m (Luobaide Store) — ✅ #21, 18/11
+- [x] Tubo in silicone 8×12, 5 m (YMAX First Met Store) — ❌ smarrito
+- [x] Tubo in silicone 3×5, 5 m (Ammax Official Store) — ✅ #22, 18/11
+
+> [!WARNING]
+> **18/11/2026: smarriti di nuovo** peristaltiche, riduzioni, diodi e tubo 8×12. Aprire le contestazioni ("Missing items", solo rimborso) prima che scada la protezione acquirente, con screenshot del tracking. Poi ricomprarli, possibilmente da un magazzino in Europa o in Italia.
 
 ## Da comprare in Italia
 
