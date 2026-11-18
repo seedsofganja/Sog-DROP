@@ -97,11 +97,11 @@ Ordinati il 23/10/2026 su AliExpress (totale circa 65 € con le spedizioni):
 - [ ] Batteria CR2032
 - [ ] Morsetti a leva **a 5 posti** (negozio cinese, 0,08–2,5 (4) mm², confezioni da 2): 3 confezioni, cioè 5 morsetti più 1 di scorta. In negozio controllare che la leva scatti e che il filo, tirato, non si sfili
 - [ ] Raccordo dal rubinetto al filtro e nastro di teflon (portare una foto del rubinetto)
-- [ ] Saldatore e stagno, se mancano
+- [x] Saldatore e stagno — ✅ già in casa
 - [ ] Guaina termorestringente, distanziali M3 e fascette
 - [ ] Nastro nero e silicone per la vasca
 - [ ] Piastre e viti per la cella di carico
-- [ ] 3-5 taniche opache per i concentrati
+- [x] ~~3-5 taniche opache~~: si usano le bottiglie originali dei 3 fertilizzanti (il tubo della peristaltica entra dal tappo)
 
 ## Ordine delle prime prove
 
